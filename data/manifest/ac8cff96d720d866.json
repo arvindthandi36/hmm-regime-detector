@@ -1,0 +1,23 @@
+{
+  "cache_key": "ac8cff96d720d866",
+  "ticker": "SPY",
+  "source": "yfinance",
+  "requested_start": "1993-01-29",
+  "requested_end": "2025-12-31",
+  "holdout_start": "2026-01-01",
+  "downloaded_at_utc": "2026-08-08T23:57:14+00:00",
+  "n_rows": 8288,
+  "first_date": "1993-01-29",
+  "last_date": "2025-12-31",
+  "columns": [
+    "open",
+    "high",
+    "low",
+    "close",
+    "adj_close",
+    "volume"
+  ],
+  "frame_sha256": "c1f8d99858384119671c7c2764a2f6ac3a2f6e303e702c89d6f63a96157087cc",
+  "yfinance_version": "1.5.2",
+  "pandas_version": "3.0.5"
+}

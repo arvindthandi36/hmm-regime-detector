@@ -1,0 +1,18 @@
+{
+  "sharpe_A": 0.5230349585438658,
+  "sharpe_B": 0.3156041727786368,
+  "sharpe_C": 0.5980767851292075,
+  "delta_A_minus_B": 0.20743078576522905,
+  "ci_low": -0.017442757161311218,
+  "ci_high": 0.4412204322099915,
+  "p_value": 0.07269273072692731,
+  "excludes_zero": false,
+  "mean_expected_durations": [
+    109.01870901461584,
+    90.77969545241262
+  ],
+  "n_mix": 2,
+  "residual_return_excess_kurtosis": 4.431773938284838,
+  "residual_max_excess_kurtosis": 10.222702441376583,
+  "null_arm_percentile_A": 75.0
+}
